@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Belajar List dan Tabel Kompleks</title>
+    </head>
+    <body>
+        <h1 bold>Table Kompleks HTML</h1>
+        <table border="1" cellspacing="0" cellpadding="10">
+            <thead align="center">
+                <tr>
+                    <!-- Baris 1 -->
+                    <th rowspan="2">Nama</th>
+                    <th colspan="2">Informasi</th>
+                </tr>
+                <tr>
+                    <!-- Baris 2 -->
+                    <th>Usia</th>
+                    <th>Asal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Danang</td>
+                    <td>19</td>
+                    <td>Nigeria</td>
+                </tr>
+                <tr>
+                    <td >Atib</td>
+                    <td>20</td>
+                    <td>Zimbabwe</td>
+                </tr>
+            </tbody>
+            <tfoot align="center">
+                <tr>
+                    <td colspan="3">Data Manusia 2025</td>
+                </tr>
+            </tfoot>
+        </table>
+        <hr>
+        <h1>Belajar Form HTML</h1>
+        <form> 
+            <!-- form checkbox -->
+            <label for="username">Username</label>
+            <input type="text" placeholder="username..." id="username">
+            <br>
+            <br>
+            <label for="email">Email</label>
+            <input type="email" placeholder="masukan email.." id="email">
+            <br>
+            <br>
+            <label for="password">Password</label>
+            <input type="password" placeholder="masukan password" id="password">
+            <br>
+            <br>
+            <!-- form radio  -->
+            <label for="jenis_kelamin">Jenis kelamin</label>
+            <br>
+            <input type="radio" id="laki-laki" name="JenisKelamin" value="Laki-laki">
+            <label for="laki-laki">Laki-laki</label>
+            <input type="radio" id="perempuan" name="JenisKelamin" value="Perempuan">
+            <label for="perempuan">Perempuan</label>
+            <br>
+            <br>
+            <label for="hobi">Hobi:</label>
+            <br>
+            <input type="checkbox" value="nyanyi" id="nyanyi">
+            <label for="nyanyi">nyanyi</label>
+            <input type="checkbox" value="ngoding" id="ngoding">
+            <label for="ngoding">ngoding</label>
+            <br>
+            <br>
+            <label for="motivasi">Motivasimu</label>
+            <textarea name="motivasi" 
+            id="motivasi" 
+            placeholder="motivasimu untuk join lintang academy"
+            rows="4"
+            cols="10"></textarea>
+            <br>
+            <br>
+            <label for="kota">Pilih asal kota:</label>
+            <select name="kota" id="kota">
+                <option value="" disabled>Pilih kotamu</option>
+                <option value="purwokerto">Purwokerto</option>
+                <option value="jakarta">Jakarta</option>
+                <option value="sukoharjo">Sukoharjo</option>
+                <option value="surabaya">Surabaya</option>
+            </select>
+            <br>
+            <br>
+            <button type="submit">kirim</button>
+        </form>
+        
+    </body>
+</html>
